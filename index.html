@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سارا گُل | فروشگاه آنلاین گل</title>
+
+    <style>
+        body {
+            font-family: "Tahoma";
+            margin: 0;
+            background: #e8f5e9;
+            color: #1b5e20;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            background: #1b5e20;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 20px;
+        }
+
+        nav a:hover {
+            color: #c8e6c9;
+        }
+
+        /* اسلایدر حرفه‌ای */
+        .slider {
+            width: 100%;
+            height: 350px;
+            background-size: cover; /* کل کادر پر شود */
+            background-repeat: no-repeat;
+            background-position: center 20%; /* گل بالای تصویر + کمی پایین مشخص */
+            animation: slider 18s infinite;
+            border-bottom: 4px solid #1b5e20;
+        }
+
+        @keyframes slider {
+            0% { background-image: url("https://lh5.googleusercontent.com/proxy/O6QPC6GS6wdCNvRgUwArIXW-INa2xqcUUrGrIK54wCB4JzrJLa1hK7kVPPEi92EWbMWQ8mIek9TQ743xPZQC_v74IVNO7UvDBv6fdGU"); }
+            33% { background-image: url("https://bakhtarflower.com/wp-content/uploads/2022/09/c997d816-a07d-41e4-b56e-f338b3202470.webp"); }
+            66% { background-image: url("https://golbama.com/uploads/thumbs/%D8%A8%D8%A7%DA%A9%D8%B3-%DA%AF%D9%84-%D8%A8%D8%A7%DA%A9%D8%B3-%DA%AF%D9%84-%DA%86%D9%88%D8%A8%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-400.webp"); }
+        }
+
+        .products {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+            gap: 25px;
+        }
+
+        .product {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .product:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .product button {
+            margin-top: 10px;
+            background: #388e3c;
+            border: none;
+            padding: 10px 18px;
+            color: white;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        .product button:hover {
+            background: #2e7d32;
+            cursor: pointer;
+        }
+
+        #about {
+            padding: 40px;
+            background: #c8e6c9;
+            border-top: 4px solid #1b5e20;
+        }
+
+        #contact {
+            padding: 40px;
+            background: #a5d6a7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1b5e20;
+            color: white;
+        }
+
+        #cart {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            width: 320px;
+            max-height: 400px;
+            overflow-y: auto;
+            background: #a5d6a7;
+            border-top-left-radius: 12px;
+            padding: 10px;
+            box-shadow: -3px -3px 10px #0003;
+            display: none;
+            z-index: 9999;
+        }
+
+        #cart h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+
+        #cart ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #cart li {
+            padding: 6px 0;
+            border-bottom: 1px solid #fff;
+        }
+
+        #cart button {
+            width: 100%;
+            padding: 10px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        #cart button:hover {
+            background: #1b5e20;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    🌸 ســارا گـــل 🌸
+</header>
+
+<nav>
+    <a href="#store">فروشگاه</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس با ما</a>
+</nav>
+
+<div class="slider"></div>
+
+<h2 style="text-align:center;margin-top:40px;font-size:30px;">فروشگاه گل‌های ویژه</h2>
+
+<div class="products" id="store">
+
+    <div class="product">
+        <img src="https://lh5.googleusercontent.com/proxy/O6QPC6GS6wdCNvRgUwArIXW-INa2xqcUUrGrIK54wCB4JzrJLa1hK7kVPPEi92EWbMWQ8mIek9TQ743xPZQC_v74IVNO7UvDBv6fdGU">
+        <h3>رز هلندی</h3>
+        <p>150,000 تومان</p>
+        <button onclick="addToCart('رز هلندی',150000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://bazrshop.com/wp-content/uploads/2021/09/chrysanthemum-beatiful-flower.jpg">
+        <h3>داوودی</h3>
+        <p>200,000 تومان</p>
+        <button onclick="addToCart('داوودی',200000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2yPyGGNTollzgrE0oDGMdCyVo5BEbQHb5EA&s">
+        <h3>ژربرا</h3>
+        <p>150,000 تومان</p>
+        <button onclick="addToCart('ژربرا',150000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://bakhtarflower.com/wp-content/uploads/2022/09/c997d816-a07d-41e4-b56e-f338b3202470.webp">
+        <h3>رز مینیاتوری</h3>
+        <p>950,000 تومان</p>
+        <button onclick="addToCart('رز مینیاتوری',950000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://shermila.net/wp-content/uploads/2020/01/%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D9%84%DB%8C%D9%84%DB%8C%D9%88%D9%85.jpg">
+        <h3>لیلیوم</h3>
+        <p>200,000 تومان (هر گل)</p>
+        <button onclick="addToCart('لیلیوم',200000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://aroosi-khaneh.com/img-flower/c.jpg">
+        <h3>دسته گل عروس</h3>
+        <p>از 1,000,000 تومان</p>
+        <button onclick="addToCart('دسته گل عروس',1000000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://dkstatics-public.digikala.com/digikala-products/578bd87090428ca755e674386acbb8294add47c1_1646487642.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90">
+        <h3>عروسک</h3>
+        <p>تماس بگیرید</p>
+        <button onclick="addToCart('عروسک',0)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://ashkinflowerstudio.com/wp-content/uploads/2025/07/featured-img-ashkin-floral-box.jpg">
+        <h3>تزئینات</h3>
+        <p>300,000 تومان</p>
+        <button onclick="addToCart('تزئینات',300000)">افزودن</button>
+    </div>
+
+    <div class="product">
+        <img src="https://golbama.com/uploads/thumbs/%D8%A8%D8%A7%DA%A9%D8%B3-%DA%AF%D9%84-%D8%A8%D8%A7%DA%A9%D8%B3-%DA%AF%D9%84-%DA%86%D9%88%D8%A8%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-400.webp">
+        <h3>باکس گل</h3>
+        <p>از 1,000,000 تومان</p>
+        <button onclick="addToCart('باکس گل',1000000)">افزودن</button>
+    </div>
+
+</div>
+
+<div id="about">
+    <h2>درباره ما</h2>
+    <p>
+        (سارا گل) تهیه زیباترین گل‌ها،  
+        بهترین انتخاب برای مناسبت‌ها، سورپرایزها و هدیه‌های خاص شماست.  
+        گل‌های تازه، قیمت مناسب و ارسال سریع در تمام بندرعباس ❤️  
+    </p>
+</div>
+
+<div id="contact">
+    <h2>تماس با ما</h2>
+    <p>📍 آدرس: هرمزگان - بندرعباس - آزادگان - جنب آزادگان ۱۱</p>
+    <p>📞 شماره: 09172809593</p>
+    <p>📸 اینستاگرام: @saragol_flora</p>
+    <p>⏱ ساعت کاری: 10 صبح تا 11 شب</p>
+</div>
+
+<footer>
+    ساخته‌شده با عشق توسط سارا گُل 🌸
+</footer>
+
+<div id="cart">
+    <h3>سبد خرید</h3>
+    <ul id="cartItems"></ul>
+    <button onclick="checkout()">ثبت سفارش</button>
+</div>
+
+<script>
+let cart = [];
+
+function addToCart(name, price){
+    cart.push({name:name, price:price});
+    updateCart();
+}
+
+function updateCart(){
+    const cartDiv = document.getElementById('cart');
+    const cartItems = document.getElementById('cartItems');
+    cartDiv.style.display = 'block';
+    cartItems.innerHTML = '';
+    cart.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = item.name + (item.price > 0 ? " - " + item.price.toLocaleString() + " تومان" : " - تماس بگیرید");
+        cartItems.appendChild(li);
+    });
+}
+
+function checkout(){
+    alert("برای ثبت سفارش با شماره 09172809593 تماس بگیرید!");
+}
+</script>
+
+</body>
+</html>
